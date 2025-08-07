@@ -10,7 +10,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useRouter } from "next/router";
 import { RefObject, memo, useCallback, useMemo, useState } from "react";
 import Comment from ".";
-import AuthorInfo from "../AuthorInfo";
+import AuthorInfo from "../asdfhhgjkl";
 import Spinner from "../Spinner";
 import CommentAction from "./Action";
 import s from "./index.module.scss";

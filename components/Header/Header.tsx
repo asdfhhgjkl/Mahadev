@@ -38,7 +38,7 @@ const Logo = () => {
         href="/"
         className="text-primary font-bold [font-size:_clamp(1.6em,2vw,3em)] ml-[.7rem]"
       >
-        facebook
+        PiBookBookmarkDuotone
       </Link>
     </div>
   );

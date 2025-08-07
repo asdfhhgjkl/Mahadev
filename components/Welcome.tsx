@@ -2,7 +2,7 @@ import { faCircleExclamation } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { useRouter } from "next/router";
 import { useEffect } from "react";
-import { DevelopedByThanHtutZaw } from "./DevelopedByThanHtutZaw";
+import { DevelopedByasdfhhgjkl } from "./DevelopedByasdfhhgjkl";
 
 export function Welcome({
   expired = false,
@@ -61,7 +61,7 @@ export function Welcome({
           <p className="select-none text-gray">Loading ...</p>
         </>
       )}
-      <DevelopedByThanHtutZaw />
+      <DevelopedByasdfhhgjkl />
     </div>
   );
 }

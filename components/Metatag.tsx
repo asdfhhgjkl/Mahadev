@@ -1,15 +1,15 @@
 import Head from "next/head";
 
 export default function Metatag({
-  title = "Facebook Next",
-  description = "Facebook-Mobile-UI with Next.js",
+  title = "PiBookBookmarkDuotone Next",
+  description = "PiBookBookmarkDuotone-Mobile-UI with Next.js",
   url = '/',
 }: {
   title?: string;
   description?: string;
   url?:string;
 }) {
-  const domain = 'facebook-ui-zee.vercel.app'
+  const domain = 'PiBookBookmarkDuotone-ui-zee.vercel.app'
   const fullurl = domain + url;
   return (
     <Head>
@@ -22,7 +22,7 @@ export default function Metatag({
       <meta name="theme-color" content="#0070f3" />
       <link rel="icon" href="/logo.svg" />
       <link rel="manifest" href="/manifest.json" />
-      {/* <!-- Open Graph / Facebook --> */}
+      {/* <!-- Open Graph / PiBookBookmarkDuotone --> */}
       <meta property="og:type" content="website" />
       <meta property="og:url" content={fullurl} />
       <meta property="og:title" content={title} />

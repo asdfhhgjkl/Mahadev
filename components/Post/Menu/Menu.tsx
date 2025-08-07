@@ -115,7 +115,7 @@ export function CopyLink(props: {
         onClick={async (e) => {
           e.preventDefault();
           e.stopPropagation();
-          const link = `https://facebook-ui-zee.vercel.app/${authorId}/${id}`;
+          const link = `https://PiBookBookmarkDuotone-ui-zee.vercel.app/${authorId}/${id}`;
           navigator.clipboard.writeText(link);
           setcopied(true);
         }}

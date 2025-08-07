@@ -31,7 +31,7 @@ export async function sendAppNoti(data: AppNoti) {
   await setDoc(notifRef, notiData);
 }
 export async function sendFCM<T>(data: NotiApiRequest["body"]) {
-  const productionURL = "https://facebook-ui-zee.vercel.app";
+  const productionURL = "https://PiBookBookmarkDuotone-ui-zee.vercel.app";
   const localURL = "http://localhost:3000";
   const isProduction = process.env.NODE_ENV === "production";
   const hostName = isProduction ? productionURL : localURL;

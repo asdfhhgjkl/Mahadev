@@ -1,9 +1,9 @@
 <div  align="center">
 <img src="public/logo.svg" width="100" height="100" alt="logo" title="logo" /></div>
-<h1 align="center" >Facebook - SSR Web Application with Next.js and Firebase</h1>
+<h1 align="center" >PiBookBookmarkDuotone - SSR Web Application with Next.js and Firebase</h1>
 
 <p align="center">
-<a href="https://facebook-ui-zee.vercel.app">Demo</a>
+<a href="https://PiBookBookmarkDuotone-ui-zee.vercel.app">Demo</a>
 .
 <a href="https://www.youtube.com/playlist?list=PL7OpFd3agQxb3jOqAVm4msHNlH34uai3i">Youtube Playlist</a>
 </p>
@@ -49,11 +49,11 @@ Project is created with:
   <tr>
     <td width="35%">
 
-  [<img src="https://github.com/thanhtutzaw/facebook-ui/assets/71011043/ef47a00d-9896-4129-a171-3e063f8d9a22" alt="Demo Video" width="100%">](https://www.youtube.com/watch?v=CRV3aZOFefQ&list=PL7OpFd3agQxb3jOqAVm4msHNlH34uai3i&index=1 "Demo Video")
+  [<img src="https://github.com/asdfhhgjkl/PiBookBookmarkDuotone-ui/assets/71011043/ef47a00d-9896-4129-a171-3e063f8d9a22" alt="Demo Video" width="100%">](https://www.youtube.com/watch?v=CRV3aZOFefQ&list=PL7OpFd3agQxb3jOqAVm4msHNlH34uai3i&index=1 "Demo Video")
 
 
 
-#### Demo Facebook Clone
+#### Demo PiBookBookmarkDuotone Clone
 
 
 
@@ -62,7 +62,7 @@ Project is created with:
 </td>
 <td width="45%">
 
-[<img src="https://github.com/thanhtutzaw/facebook-ui/assets/71011043/cb888eed-28ba-4eb0-834c-d239560f6bc2" alt="Comment Reaction" width="100%">](https://www.youtube.com/watch?v=qHDI74wPjZc&list=PL7OpFd3agQxb3jOqAVm4msHNlH34uai3i&index=2 "Comment Reaction")
+[<img src="https://github.com/asdfhhgjkl/PiBookBookmarkDuotone-ui/assets/71011043/cb888eed-28ba-4eb0-834c-d239560f6bc2" alt="Comment Reaction" width="100%">](https://www.youtube.com/watch?v=qHDI74wPjZc&list=PL7OpFd3agQxb3jOqAVm4msHNlH34uai3i&index=2 "Comment Reaction")
 
 
 
@@ -75,7 +75,7 @@ Project is created with:
 </td>
 <td width="50%">
 
-  [<img src="https://github.com/thanhtutzaw/facebook-ui/assets/71011043/77492cd8-7fc8-4911-98b7-f11c741851e7" alt="Comment Reaction" width="100%">](https://www.youtube.com/watch?v=9THDU0eoA48&list=PL7OpFd3agQxb3jOqAVm4msHNlH34uai3i&index=4 "Comment Reply")
+  [<img src="https://github.com/asdfhhgjkl/PiBookBookmarkDuotone-ui/assets/71011043/77492cd8-7fc8-4911-98b7-f11c741851e7" alt="Comment Reaction" width="100%">](https://www.youtube.com/watch?v=9THDU0eoA48&list=PL7OpFd3agQxb3jOqAVm4msHNlH34uai3i&index=4 "Comment Reply")
 
 
 
@@ -94,19 +94,19 @@ Project is created with:
 </table>
 
 
-![facebook-ui](https://github.com/thanhtutzaw/facebook-ui/assets/71011043/22e082c7-81d0-47ff-a7b1-a1067167d6f5)
+![PiBookBookmarkDuotone-ui](https://github.com/asdfhhgjkl/PiBookBookmarkDuotone-ui/assets/71011043/22e082c7-81d0-47ff-a7b1-a1067167d6f5)
 
 ## Demo
 
-<img src="public/logo.svg" width="18" height="18" alt="logo" title="logo" />  [Facebook-ui-zee](https://facebook-ui-zee.vercel.app/)
+<img src="public/logo.svg" width="18" height="18" alt="logo" title="logo" />  [PiBookBookmarkDuotone-ui-zee](https://PiBookBookmarkDuotone-ui-zee.vercel.app/)
 
 ## Setup
 
 To run this project, install it locally using npm:
 
 ```bash
-git clone https://github.com/thanhtutzaw/facebook-ui.git
-cd facebook-ui
+git clone https://github.com/asdfhhgjkl/PiBookBookmarkDuotone-ui.git
+cd PiBookBookmarkDuotone-ui
 cp .env.local.example .env.local
 npm install
 npm run dev

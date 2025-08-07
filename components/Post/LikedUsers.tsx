@@ -12,7 +12,7 @@ import {
   getProfileByUID,
 } from "../../lib/firebase";
 import { Post, account, likes } from "../../types/interfaces";
-import AuthorInfo from "../AuthorInfo";
+import AuthorInfo from "../asdfhhgjkl";
 import Spinner from "../Spinner";
 
 export function LikedUsers({

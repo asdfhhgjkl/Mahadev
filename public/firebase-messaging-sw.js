@@ -34,9 +34,9 @@ importScripts('https://www.gstatic.com/firebasejs/9.1.1/firebase-app-compat.js')
 importScripts('https://www.gstatic.com/firebasejs/9.1.1/firebase-messaging-compat.js'); // Import the Firebase v9 compat library for messaging
 const firebaseConfig = {
     apiKey: "AIzaSyAQ5kO77FuROPbxNsn9o3XT4cvyYOdCDHE",
-    authDomain: "facebook-37f93.firebaseapp.com",
-    projectId: "facebook-37f93",
-    storageBucket: "facebook-37f93.appspot.com",
+    authDomain: "PiBookBookmarkDuotone-37f93.firebaseapp.com",
+    projectId: "PiBookBookmarkDuotone-37f93",
+    storageBucket: "PiBookBookmarkDuotone-37f93.appspot.com",
     messagingSenderId: "1050578101323",
     appId: "1:1050578101323:web:f0cea355bd01e045cc99ce",
     measurementId: "G-ME0NSYLYR3"
@@ -63,23 +63,23 @@ async function openTab(link) {
         includeUncontrolled: true,
         type: 'window'
     });
-    let facebookClient;
+    let PiBookBookmarkDuotoneClient;
     for (const client of allClients) {
         console.log({ client, allClients })
         const url = new URL(client.url);
         if (url.pathname === link) {
             await client.focus();
-            facebookClient = client;
-            console.log(facebookClient);
+            PiBookBookmarkDuotoneClient = client;
+            console.log(PiBookBookmarkDuotoneClient);
             break;
         } else {
             // await client.openWindow(link);
             // await clients.openWindow(link)
         }
     }
-    // console.log(facebookClient);
-    if (!facebookClient) {
-        facebookClient = await clients.openWindow(link);
+    // console.log(PiBookBookmarkDuotoneClient);
+    if (!PiBookBookmarkDuotoneClient) {
+        PiBookBookmarkDuotoneClient = await clients.openWindow(link);
         // window.open(url, '_blank');
     }
 

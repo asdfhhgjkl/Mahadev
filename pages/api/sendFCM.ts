@@ -44,7 +44,7 @@ export default async function handleFCM(
 ) {
   const {
     timestamp,
-    title = "Facebook",
+    title = "PiBookBookmarkDuotone",
     recieptId,
     messageBody,
     message,

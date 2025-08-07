@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/router";
-import { DevelopedByThanHtutZaw } from "../../components/DevelopedByThanHtutZaw";
+import { DevelopedByasdfhhgjkl } from "../../components/";
 import Signup from "../../components/Signup";
 import signupStyles from "../../components/Signup/index.module.scss";
 import Spinner from "../../components/Spinner";
@@ -34,8 +34,8 @@ export default function Login() {
     <>
       <Metatag
         url={router.pathname}
-        title="Login | Facebook Next"
-        description="Login | Facebook-Mobile-UI with Next.js"
+        title="Login | PiBookBookmarkDuotone Next"
+        description="Login | PiBookBookmarkDuotone-Mobile-UI with Next.js"
       />
       <section
         className={` h-[100dvh] flex flex-col justify-center items-center gap-4 ${styles.login}`}
@@ -197,7 +197,7 @@ export default function Login() {
             </Link>
           </>
         )}
-        <DevelopedByThanHtutZaw toggleSignUp={toggleSignUp} />
+        <DevelopedByasdfhhgjkl toggleSignUp={toggleSignUp} />
       </section>
     </>
   );

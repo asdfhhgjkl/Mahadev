@@ -1,5 +1,4 @@
-const EXTERNAL_DATA_URL = 'https://facebook-ui-zee.vercel.app/';
-import { getServerSidePaths } from '../../[user]/[post]';
+const EXTERNAL_DATA_URL = 'https://PiBookBookmarkDuotone-ui-zee.vercel.app/';
 function generateSiteMap(posts) {
   return `<?xml version="1.0" encoding="UTF-8"?>
    <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

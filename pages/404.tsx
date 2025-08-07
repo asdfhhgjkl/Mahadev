@@ -8,8 +8,8 @@ function ErrorPage(props: { title?: string }) {
   return (
     <>
       <Head>
-        <title>{`404 | Facebook Next`}</title>
-        <meta name="description" content={`Facebook-Mobile-UI with Next.js`} />
+        <title>{`404 | PiBookBookmarkDuotone Next`}</title>
+        <meta name="description" content={`PiBookBookmarkDuotone-Mobile-UI with Next.js`} />
         <meta
           name="viewport"
           content="width=device-width, initial-scale=1.0, user-scalable=no"

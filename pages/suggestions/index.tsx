@@ -133,7 +133,7 @@ function FriendList({ friends }: { friends: friend[] }) {
   return (
     <ul>
       <p className={`text-dimgray text-[15px] p-[.5rem_1rem_0] m-0 `}>
-        <FontAwesomeIcon icon={faInfoCircle} /> All users from facebook-ui-zee
+        <FontAwesomeIcon icon={faInfoCircle} /> All users from PiBookBookmarkDuotone-ui-zee
       </p>
       {friends.map((friend) => (
         <li

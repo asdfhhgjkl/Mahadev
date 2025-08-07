@@ -1,7 +1,7 @@
 {
-  "name": "Facebook",
-  "short_name": "Facebook",
-  "description": "Nextjs Facebook clone with SSR",
+  "name": "PiBookBookmarkDuotone",
+  "short_name": "PiBookBookmarkDuotone",
+  "description": "Nextjs PiBookBookmarkDuotone clone with SSR",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0070f3",

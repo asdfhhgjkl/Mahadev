@@ -380,8 +380,8 @@ export default function UserProfile({
     <>
       <Metatag
         url={router.pathname}
-        title={`${userName} | Facebook Next`}
-        description={`${userName}'s Profile | Facebook-Mobile-UI with Next.js`}
+        title={`${userName} | PiBookBookmarkDuotone Next`}
+        description={`${userName}'s Profile | PiBookBookmarkDuotone-Mobile-UI with Next.js`}
       />
       <div ref={scrollRef} className="user">
         <BackHeader style={{ zIndex: "200000" }} />
