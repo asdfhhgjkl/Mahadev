@@ -24,7 +24,7 @@
     "@use-gesture/react": "^10.2.27",
     "eslint": "8.29.0",
     "file-loader": "^6.2.0",
-    "firebase": "^9.15.0",
+    "firebase": "^9.23.0",
     "firebase-admin": "^11.9.0",
     "framer-motion": "^10.12.16",
     "next": "^14.0.2",
